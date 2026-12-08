@@ -4,7 +4,9 @@
 
 How many records does a cross-attention reader need to score to retrieve one digit? This 9,778-parameter PyTorch model groups memory into four-record pages and chooses how many pages to open for each query. On synthetic key–value recall, it recovered the correct digit on 94.34–96.24% of test queries while computing 37.45–42.10% fewer query-time similarity scores than dense attention.
 
-[Training code](train_recall.py) · [Results](#results) · [Checkpoint and raw counts](results/recall.json)
+[Interactive demo](https://codedbysrihari.github.io/labs/adaptive-memory.html) · [Training code](train_recall.py) · [Results](#results) · [Checkpoint and raw counts](results/recall.json)
+
+In the browser demo, choose a memory length and query key to see which pages the router opens. Compare the predicted digit and number of scores with the dense reader on the same memory.
 
 ## Run it
 
