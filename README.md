@@ -1,6 +1,6 @@
-# Adaptive page retrieval for attention
+# Adaptive Page Retrieval for Attention
 
-*Self-directed research project, 2026. Not peer reviewed.*
+*Srihari K (codedbysrihari) · Self-directed research project, 2026. Not peer reviewed.*
 
 How many records does a cross-attention reader need to score to retrieve one digit? This 9,778-parameter PyTorch model groups memory into four-record pages and chooses how many pages to open for each query. On synthetic key–value recall, it recovered the correct digit on 94.34–96.24% of test queries while computing 37.45–42.10% fewer query-time similarity scores than dense attention.
 
